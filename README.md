@@ -74,7 +74,7 @@
   </tbody>
 </table>
 
-<p align="center"><sub>All certificates are available to view in the <a href="https://hasnain538.github.io/#certifications">portfolio certifications section</a>.</sub></p>
+<p align="center"><sub>All certificates are available to view in the <a href="https://hasnain538.github.io/certifications.html">portfolio certifications section</a>.</sub></p>
 
 ## Experience
 
