@@ -22,6 +22,14 @@
 </p>
 
 <p align="center">
+  <a href="https://www.tiktok.com/@hasnain_baloch38"><img src="https://img.shields.io/badge/TikTok-@hasnain__baloch38-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" /></a>
+  <a href="https://www.facebook.com/share/1CrmseRySm/"><img src="https://img.shields.io/badge/Facebook-Profile-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
+  <a href="https://www.instagram.com/hasnain_baloch00/"><img src="https://img.shields.io/badge/Instagram-@hasnain__baloch00-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://www.threads.com/@hasnain_baloch00"><img src="https://img.shields.io/badge/Threads-@hasnain__baloch00-000000?style=for-the-badge&logo=threads&logoColor=white" alt="Threads" /></a>
+  <a href="https://github.com/HASNAIN538"><img src="https://img.shields.io/badge/GitHub-HASNAIN538-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/Based_in-Islamabad_%26_Lahore,_Pakistan-38bdf8?style=flat-square&logo=googlemaps&logoColor=white" alt="Location" />
   <img src="https://img.shields.io/badge/BS_IT-Ghazi_University_2020--2024-818cf8?style=flat-square&logo=googlescholar&logoColor=white" alt="Education" />
   <img src="https://img.shields.io/badge/Open_to-Opportunities-2dd4bf?style=flat-square" alt="Open to opportunities" />
@@ -172,6 +180,11 @@
   <a href="tel:+923348287374"><img src="https://img.shields.io/badge/Phone-+92_334_8287374-2dd4bf?style=flat-square&logo=whatsapp&logoColor=white" alt="Phone" /></a>
   <a href="https://www.linkedin.com/in/hasnain-abbas-624956272/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://hasnain538.github.io"><img src="https://img.shields.io/badge/Portfolio-Visit-818cf8?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://github.com/HASNAIN538"><img src="https://img.shields.io/badge/GitHub-HASNAIN538-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://www.tiktok.com/@hasnain_baloch38"><img src="https://img.shields.io/badge/TikTok-@hasnain__baloch38-000000?style=flat-square&logo=tiktok&logoColor=white" alt="TikTok" /></a>
+  <a href="https://www.facebook.com/share/1CrmseRySm/"><img src="https://img.shields.io/badge/Facebook-Connect-1877F2?style=flat-square&logo=facebook&logoColor=white" alt="Facebook" /></a>
+  <a href="https://www.instagram.com/hasnain_baloch00/"><img src="https://img.shields.io/badge/Instagram-@hasnain__baloch00-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://www.threads.com/@hasnain_baloch00"><img src="https://img.shields.io/badge/Threads-@hasnain__baloch00-000000?style=flat-square&logo=threads&logoColor=white" alt="Threads" /></a>
   <a href="assets/Hasnain-Abbas-CV.pdf"><img src="https://img.shields.io/badge/Resume-Download-38bdf8?style=flat-square&logo=adobeacrobatreader&logoColor=white" alt="Resume" /></a>
 </p>
 
