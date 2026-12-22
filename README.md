@@ -58,23 +58,53 @@
     </tr>
   </thead>
   <tbody>
-    <tr><td><strong>ISO/IEC 27001:2022 Lead Auditor</strong></td><td>Mastermind Assurance</td><td>GRC &amp; Audit</td><td>2026</td></tr>
-    <tr><td><strong>ISO/IEC 27001:2022 Information Security Associate</strong></td><td>SkillFront</td><td>GRC &amp; Audit</td><td>2025</td></tr>
-    <tr><td><strong>Certified GRC Professional (CGRCP)</strong></td><td>Red Team Leaders</td><td>GRC &amp; Audit</td><td>2026</td></tr>
-    <tr><td><strong>AI Security &amp; Governance</strong></td><td>Securiti</td><td>AI Governance</td><td>2025</td></tr>
-    <tr><td><strong>Certified SOC Analyst (CSA)</strong></td><td>EC-Council</td><td>SOC &amp; Blue Team</td><td>2025</td></tr>
-    <tr><td><strong>Certified Blue Team Practitioner (CBTP) — Merit</strong></td><td>SecOps Group</td><td>SOC &amp; Blue Team</td><td>2026</td></tr>
-    <tr><td><strong>Certified Ransomware Protection Officer (CRPO)</strong></td><td>EU Cyber Academy</td><td>SOC &amp; Blue Team</td><td>2025</td></tr>
-    <tr><td><strong>Certified Phishing Prevention Specialist (CPPS)</strong></td><td>Hack &amp; Fix Academy</td><td>SOC &amp; Blue Team</td><td>2025</td></tr>
-    <tr><td><strong>Cyber Threat Intelligence 101</strong></td><td>ARCx</td><td>Threat Intelligence</td><td>2025</td></tr>
-    <tr><td><strong>Foundations of Log Analysis for Cyber Defense</strong></td><td>Red Team Leaders</td><td>SOC &amp; Blue Team</td><td>2025</td></tr>
-    <tr><td><strong>Certified Threat Intelligence &amp; Governance Analyst (CTIGA)</strong></td><td>Red Team Leaders</td><td>Threat Intelligence</td><td>2026</td></tr>
-    <tr><td><strong>Certified Cybersecurity Educator Professional (CCEP)</strong></td><td>Red Team Leaders</td><td>Professional</td><td>2025</td></tr>
-    <tr><td><strong>Vulnerability Assessment &amp; Penetration Testing (VAPT)</strong></td><td>Alison</td><td>Offensive Security</td><td>2024</td></tr>
+    <tr><td><a href="certificates/iso-27001-lead-auditor-mastermind.pdf"><strong>ISO/IEC 27001:2022 Lead Auditor</strong></a></td><td>Mastermind Assurance</td><td>GRC &amp; Audit</td><td>2026</td></tr>
+    <tr><td><a href="certificates/iso-27001-information-security-associate-skillfront.pdf"><strong>ISO/IEC 27001:2022 Information Security Associate</strong></a></td><td>SkillFront</td><td>GRC &amp; Audit</td><td>2025</td></tr>
+    <tr><td><a href="certificates/cgrcp-certified-grc-professional.pdf"><strong>Certified GRC Professional (CGRCP)</strong></a></td><td>Red Team Leaders</td><td>GRC &amp; Audit</td><td>2026</td></tr>
+    <tr><td><a href="certificates/ai-security-and-governance-securiti.pdf"><strong>AI Security &amp; Governance</strong></a></td><td>Securiti</td><td>AI Governance</td><td>2025</td></tr>
+    <tr><td><a href="certificates/csa-certified-soc-analyst-ec-council.pdf"><strong>Certified SOC Analyst (CSA)</strong></a></td><td>EC-Council</td><td>SOC &amp; Blue Team</td><td>2025</td></tr>
+    <tr><td><a href="certificates/cbtp-certified-blue-team-practitioner.pdf"><strong>Certified Blue Team Practitioner (CBTP) — Merit</strong></a></td><td>SecOps Group</td><td>SOC &amp; Blue Team</td><td>2026</td></tr>
+    <tr><td><a href="certificates/crpo-certified-ransomware-protection-officer.pdf"><strong>Certified Ransomware Protection Officer (CRPO)</strong></a></td><td>EU Cyber Academy</td><td>SOC &amp; Blue Team</td><td>2025</td></tr>
+    <tr><td><a href="certificates/cpps-certified-phishing-prevention-specialist.pdf"><strong>Certified Phishing Prevention Specialist (CPPS)</strong></a></td><td>Hack &amp; Fix Academy</td><td>SOC &amp; Blue Team</td><td>2025</td></tr>
+    <tr><td><a href="certificates/cti-101-arcx.pdf"><strong>Cyber Threat Intelligence 101</strong></a></td><td>ARCx</td><td>Threat Intelligence</td><td>2025</td></tr>
+    <tr><td><a href="certificates/foundations-of-log-analysis-for-cyber-defense.pdf"><strong>Foundations of Log Analysis for Cyber Defense</strong></a></td><td>Red Team Leaders</td><td>SOC &amp; Blue Team</td><td>2025</td></tr>
+    <tr><td><a href="certificates/ctiga-threat-intelligence-governance-analyst.pdf"><strong>Certified Threat Intelligence &amp; Governance Analyst (CTIGA)</strong></a></td><td>Red Team Leaders</td><td>Threat Intelligence</td><td>2026</td></tr>
+    <tr><td><a href="certificates/ccep-cybersecurity-educator-professional.pdf"><strong>Certified Cybersecurity Educator Professional (CCEP)</strong></a></td><td>Red Team Leaders</td><td>Professional</td><td>2025</td></tr>
+    <tr><td><a href="certificates/vapt-alison.pdf"><strong>Vulnerability Assessment &amp; Penetration Testing (VAPT)</strong></a></td><td>Alison</td><td>Offensive Security</td><td>2024</td></tr>
+    <tr><td><a href="certificates/nasa-observe-the-moon-2024.png"><strong>International Observe the Moon Night 2024</strong></a></td><td>NASA</td><td>Recognition</td><td>2024</td></tr>
   </tbody>
 </table>
 
-<p align="center"><sub>All certificates are available to view in the <a href="https://hasnain538.github.io/certifications.html">portfolio certifications section</a>.</sub></p>
+<details>
+<summary><strong>View all 14 certificate previews</strong></summary>
+<br />
+<p align="center">
+  <a href="certificates/iso-27001-lead-auditor-mastermind.pdf"><img src="certificates/thumbs/iso-27001-lead-auditor-mastermind.jpg" alt="ISO/IEC 27001:2022 Lead Auditor" width="250" /></a>
+  <a href="certificates/iso-27001-information-security-associate-skillfront.pdf"><img src="certificates/thumbs/iso-27001-information-security-associate-skillfront.jpg" alt="ISO/IEC 27001:2022 Information Security Associate" width="250" /></a>
+  <a href="certificates/cgrcp-certified-grc-professional.pdf"><img src="certificates/thumbs/cgrcp-certified-grc-professional.jpg" alt="Certified GRC Professional" width="250" /></a>
+</p>
+<p align="center">
+  <a href="certificates/ai-security-and-governance-securiti.pdf"><img src="certificates/thumbs/ai-security-and-governance-securiti.jpg" alt="AI Security and Governance" width="250" /></a>
+  <a href="certificates/csa-certified-soc-analyst-ec-council.pdf"><img src="certificates/thumbs/csa-certified-soc-analyst-ec-council.jpg" alt="Certified SOC Analyst" width="250" /></a>
+  <a href="certificates/cbtp-certified-blue-team-practitioner.pdf"><img src="certificates/thumbs/cbtp-certified-blue-team-practitioner.jpg" alt="Certified Blue Team Practitioner" width="250" /></a>
+</p>
+<p align="center">
+  <a href="certificates/crpo-certified-ransomware-protection-officer.pdf"><img src="certificates/thumbs/crpo-certified-ransomware-protection-officer.jpg" alt="Certified Ransomware Protection Officer" width="250" /></a>
+  <a href="certificates/cpps-certified-phishing-prevention-specialist.pdf"><img src="certificates/thumbs/cpps-certified-phishing-prevention-specialist.jpg" alt="Certified Phishing Prevention Specialist" width="250" /></a>
+  <a href="certificates/cti-101-arcx.pdf"><img src="certificates/thumbs/cti-101-arcx.jpg" alt="Cyber Threat Intelligence 101" width="250" /></a>
+</p>
+<p align="center">
+  <a href="certificates/foundations-of-log-analysis-for-cyber-defense.pdf"><img src="certificates/thumbs/foundations-of-log-analysis-for-cyber-defense.jpg" alt="Foundations of Log Analysis for Cyber Defense" width="250" /></a>
+  <a href="certificates/ctiga-threat-intelligence-governance-analyst.pdf"><img src="certificates/thumbs/ctiga-threat-intelligence-governance-analyst.jpg" alt="Certified Threat Intelligence and Governance Analyst" width="250" /></a>
+  <a href="certificates/ccep-cybersecurity-educator-professional.pdf"><img src="certificates/thumbs/ccep-cybersecurity-educator-professional.jpg" alt="Certified Cybersecurity Educator Professional" width="250" /></a>
+</p>
+<p align="center">
+  <a href="certificates/vapt-alison.pdf"><img src="certificates/thumbs/vapt-alison.jpg" alt="Vulnerability Assessment and Penetration Testing" width="250" /></a>
+  <a href="certificates/nasa-observe-the-moon-2024.png"><img src="certificates/thumbs/nasa-observe-the-moon-2024.jpg" alt="NASA International Observe the Moon Night 2024" width="250" /></a>
+</p>
+</details>
+
+<p align="center"><sub>All 14 certificates are stored in this repository under <a href="certificates/"><code>certificates/</code></a> and in the <a href="https://hasnain538.github.io/certifications.html">portfolio certifications section</a>.</sub></p>
 
 ## Experience
 
