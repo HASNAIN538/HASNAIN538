@@ -1,12 +1,14 @@
 <div align="center">
-  <img src="assets/banner.svg" alt="Hasnain Abbas — GRC and Cybersecurity Engineer" width="100%" />
+  <img src="assets/banner.svg" alt="Hasnain Abbas — Cybersecurity Engineer and Information Security Auditor" width="100%" />
 </div>
 
 <div align="center">
   <img src="assets/avatar-circle.png" alt="Hasnain Abbas" width="150" />
 </div>
 
-<h3 align="center">GRC &amp; Cybersecurity Engineer · Information Security Auditor · SOC Analyst · VAPT Specialist</h3>
+<h3 align="center">Cybersecurity Engineer &amp; Information Security Auditor</h3>
+
+<p align="center"><strong>GRC Specialist · SOC Analyst · VAPT Specialist</strong></p>
 
 <p align="center">
   I help organizations build security programs that are <strong>governed, tested and proven</strong> — through ISO/IEC 27001:2022 audits, risk assessments, SOC monitoring, vulnerability assessments and penetration testing.
