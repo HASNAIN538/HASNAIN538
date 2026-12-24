@@ -8,7 +8,7 @@
 
 <h3 align="center">Cybersecurity Engineer</h3>
 
-<p align="center"><strong>GRC Specialist · SOC Analyst · VAPT Specialist</strong></p>
+<p align="center"><strong>Protecting your organization&#39;s data, systems and compliance.</strong></p>
 
 <p align="center">
   I help organizations build security programs that are <strong>governed, tested and proven</strong> — through ISO/IEC 27001:2022 ISMS implementation and audits, risk assessments, SOC monitoring, vulnerability assessments and penetration testing.
