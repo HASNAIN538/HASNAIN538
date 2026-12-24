@@ -163,7 +163,7 @@
 - Audit evidence management
 - Risk-based problem solving and stakeholder communication
 - Microsoft Office, WPS Office, LibreOffice
-- **Languages:** English (Fluent)
+- **Languages:** English (Fluent), Urdu, Punjabi, Balochi (Native), Saraiki (Intermediate)
 
 ## Tech Stack
 
