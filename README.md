@@ -55,6 +55,23 @@
 | **SOC & Incident Response** | SIEM monitoring with Wazuh & Splunk, threat detection, threat hunting, log analysis, incident investigation & response, cyber threat intelligence, vulnerability management |
 | **Digital Forensics** | Disk & memory forensics, evidence acquisition and analysis with Autopsy, Volatility and FTK Imager, technical reporting |
 
+## Featured Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://hasnain538.github.io">Portfolio Website</a></h3>
+      <p>Interactive cybersecurity portfolio covering GRC &amp; ISO/IEC 27001:2022, SOC operations, VAPT methodology, projects and verifiable certifications.</p>
+      <p><code>HTML</code> · <code>CSS</code> · <code>JavaScript</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/HASNAIN538/Awesome-Bug-Bounty-Tools-Contents">Awesome Bug Bounty Tools</a></h3>
+      <p>Curated collection of 300+ bug bounty and web application security tools for reconnaissance, exploitation, vulnerability scanning and more.</p>
+      <p><code>Recon</code> · <code>Fuzzing</code> · <code>VAPT</code> · <code>Payloads</code></p>
+    </td>
+  </tr>
+</table>
+
 ## Certifications
 
 <table>
