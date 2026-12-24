@@ -62,7 +62,7 @@
     <rect x="196" y="276" width="146" height="32" rx="16" fill="#0c1c31" stroke="#2dd4bf" stroke-opacity="0.45"/>
     <text x="269" y="297" text-anchor="middle">ISO/IEC 27001:2022</text>
     <rect x="354" y="276" width="118" height="32" rx="16" fill="#0c1c31" stroke="#38bdf8" stroke-opacity="0.45"/>
-    <text x="413" y="297" text-anchor="middle">NIST CSF · COBIT</text>
+    <text x="413" y="297" text-anchor="middle">OWASP TOP 10</text>
     <rect x="484" y="276" width="134" height="32" rx="16" fill="#0c1c31" stroke="#818cf8" stroke-opacity="0.5"/>
     <text x="551" y="297" text-anchor="middle">SOC · SIEM · DFIR</text>
   </g>

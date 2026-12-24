@@ -39,11 +39,15 @@
 
 ## About Me
 
-- Cybersecurity Professional and Information Security Auditor specializing in **Governance, Risk & Compliance (GRC)**, **ISO/IEC 27001:2022**, **ISMS implementation** and **Cybersecurity Engineering**.
-- Currently supporting **ISO/IEC 27001:2022 implementation, external security audits, internal control assessments, risk treatment and compliance documentation** at Security Experts (Pvt.) Limited.
-- Hands-on experience across **SOC operations, SIEM monitoring, threat detection, incident response and digital forensics**.
-- Conduct **vulnerability assessments and penetration testing** across web, mobile and API applications aligned with the OWASP Top 10.
-- Working knowledge of **ISO 27001, NIST CSF, NIST SP 800-53, COBIT 2019, CIS Controls v8, PCI DSS, GDPR and ITIL 4**.
+- Cybersecurity Engineer with **hands-on experience in information security since 2021**, specializing in **ISO/IEC 27001:2022 ISMS implementation, risk assessment and security auditing**.
+- Contributed to **10+ internal and 4+ external audits** while supporting ISMS implementation, risk treatment, control validation and compliance documentation at Security Experts (Pvt.) Limited.
+- Experienced in **vulnerability assessment and penetration testing** of web, mobile and API applications based on the **OWASP Top 10**.
+- Hands-on exposure to **SIEM monitoring, incident investigation and digital forensics**, with a commitment to reducing security risk and strengthening compliance through clear, actionable reporting.
+
+## Key Frameworks
+
+- **ISO/IEC 27001:2022** — ISMS implementation and auditing, gap analysis, risk assessment and treatment, control assessment, audit evidence, risk registers.
+- **OWASP Top 10** — Web application vulnerability assessment and penetration testing; API and mobile application security testing.
 
 ## What I Do
 
@@ -114,35 +118,49 @@
 
 <p align="center"><sub>All 14 certificates are stored in this repository under <a href="certificates/"><code>certificates/</code></a> and in the <a href="https://hasnain538.github.io/certifications.html">portfolio certifications section</a>.</sub></p>
 
+## Additional Training
+
+- **Certified Ethical Hacker (CEH) &amp; Computer Hacking Forensic Investigator (CHFI)** — Hazza Institute / NAVTTC
+- **Certified in Risk and Information Systems Control (CRISC)** — Bootcamp, PKCERT &amp; Security Experts
+- **Cyber Forensics &amp; Threat Hunting** — Udemy
+
 ## Experience
 
 **Cybersecurity Engineer &amp; Information Security Auditor** · Security Experts (Pvt.) Limited · `2024 — Present`
 - Support ISO/IEC 27001:2022 implementation, ISMS documentation and compliance activities.
-- Participate in 4+ external security and compliance audits and contribute to 10+ internal audit and control assessment activities.
-- Conduct vulnerability assessments, risk-based security evaluations and security control validation.
-- Prepare audit evidence, compliance reports, risk registers and security documentation.
+- Participated in 4+ external security and compliance audits and contributed to 10+ internal audit and control assessment activities.
+- Conduct vulnerability assessments and risk-based security evaluations.
+- Support risk identification, treatment planning, remediation tracking and control validation.
+- Verify security controls, review ISMS documentation, collect audit evidence and identify non-compliances.
+- Prepare compliance reports, risk registers and security documentation.
+- Assist in cyber threat intelligence, incident response and security monitoring.
+- Participate in cybersecurity exercises, technical assessments and awareness initiatives.
 
 **SOC Intern** · ITSOLERA (Remote) · `Jul 2025 — Sep 2025`
 - Monitored security alerts and events using Wazuh and Splunk SIEM.
 - Assisted in incident detection, investigation, escalation, log analysis and threat hunting.
+- Identified suspicious activities and potential security anomalies, and documented incidents.
 
 **Cybersecurity Engineer &amp; Project Coordinator** · CODLINE LLP · `Oct 2023 — Oct 2024`
-- Conducted vulnerability assessments of web and mobile applications and assisted with penetration testing.
-- Supported secure network configurations with firewalls, IDS/IPS and VPN security controls.
+- Conducted vulnerability assessments of web and mobile applications.
+- Assisted with penetration testing, remediation and validation.
+- Supported secure network configurations with firewalls, IDS/IPS and VPN controls.
+- Coordinated technical project activities and security deliverables.
 
 **Freelance Cybersecurity Specialist** · Fiverr · `2021 — Present`
-- Deliver penetration testing, vulnerability assessment and digital forensic services with technical reporting and remediation recommendations.
+- Deliver penetration testing and vulnerability assessment services for web applications and IT environments.
+- Perform digital forensic investigations and security analysis.
+- Prepare technical reports with remediation recommendations.
 
 ## Tech Stack
 
 <p>
   <img src="https://img.shields.io/badge/ISO%2FIEC_27001:2022-2dd4bf?style=flat-square&logoColor=white" alt="ISO 27001" />
-  <img src="https://img.shields.io/badge/NIST_CSF-38bdf8?style=flat-square" alt="NIST CSF" />
-  <img src="https://img.shields.io/badge/NIST_SP_800--53-38bdf8?style=flat-square" alt="NIST 800-53" />
-  <img src="https://img.shields.io/badge/COBIT_2019-818cf8?style=flat-square" alt="COBIT" />
-  <img src="https://img.shields.io/badge/CIS_Controls_v8-818cf8?style=flat-square" alt="CIS Controls" />
-  <img src="https://img.shields.io/badge/PCI_DSS-64748b?style=flat-square" alt="PCI DSS" />
-  <img src="https://img.shields.io/badge/GDPR-64748b?style=flat-square" alt="GDPR" />
+  <img src="https://img.shields.io/badge/ISMS_Implementation-2dd4bf?style=flat-square" alt="ISMS Implementation" />
+  <img src="https://img.shields.io/badge/Risk_Assessment_%26_Treatment-38bdf8?style=flat-square" alt="Risk Assessment and Treatment" />
+  <img src="https://img.shields.io/badge/Security_Auditing-38bdf8?style=flat-square" alt="Security Auditing" />
+  <img src="https://img.shields.io/badge/OWASP_Top_10-818cf8?style=flat-square" alt="OWASP Top 10" />
+  <img src="https://img.shields.io/badge/API_%26_Mobile_Security-818cf8?style=flat-square" alt="API and Mobile Security" />
 </p>
 <p>
   <img src="https://img.shields.io/badge/Wazuh-2dd4bf?style=flat-square&logo=wazuh&logoColor=white" alt="Wazuh" />
