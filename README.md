@@ -70,6 +70,13 @@
       <p><code>Recon</code> · <code>Fuzzing</code> · <code>VAPT</code> · <code>Payloads</code></p>
     </td>
   </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3><a href="https://github.com/HASNAIN538/Cybersecurity-Labs-and-Reports">Cybersecurity Labs &amp; Reports</a></h3>
+      <p>Hands-on SOC lab reports, GRC project tasks and practical cybersecurity articles covering Wazuh, Wireshark, threat hunting, memory forensics and incident detection.</p>
+      <p><code>Wazuh</code> · <code>Splunk</code> · <code>Wireshark</code> · <code>Suricata</code> · <code>Volatility</code> · <code>GRC</code></p>
+    </td>
+  </tr>
 </table>
 
 ## Certifications
