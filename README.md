@@ -1,17 +1,17 @@
 <div align="center">
-  <img src="assets/banner.svg" alt="Hasnain Abbas — Cybersecurity Engineer and Information Security Auditor" width="100%" />
+  <img src="assets/banner.svg" alt="Hasnain Abbas — Cybersecurity Engineer" width="100%" />
 </div>
 
 <div align="center">
   <img src="assets/avatar-circle.png" alt="Hasnain Abbas" width="150" />
 </div>
 
-<h3 align="center">Cybersecurity Engineer &amp; Information Security Auditor</h3>
+<h3 align="center">Cybersecurity Engineer</h3>
 
 <p align="center"><strong>GRC Specialist · SOC Analyst · VAPT Specialist</strong></p>
 
 <p align="center">
-  I help organizations build security programs that are <strong>governed, tested and proven</strong> — through ISO/IEC 27001:2022 audits, risk assessments, SOC monitoring, vulnerability assessments and penetration testing.
+  I help organizations build security programs that are <strong>governed, tested and proven</strong> — through ISO/IEC 27001:2022 ISMS implementation and audits, risk assessments, SOC monitoring, vulnerability assessments and penetration testing.
 </p>
 
 <p align="center">
@@ -39,19 +39,20 @@
 
 ## About Me
 
-- Cybersecurity Professional and Information Security Auditor specializing in **Governance, Risk & Compliance (GRC)**, **ISO/IEC 27001:2022**, **ISMS implementation** and **Cybersecurity Engineering**.
-- Currently supporting **ISO/IEC 27001:2022 implementation, external security audits, internal control assessments, risk treatment and compliance documentation** at Security Experts (Pvt.) Limited.
-- Hands-on experience across **SOC operations, SIEM monitoring, threat detection, incident response and digital forensics**.
-- Conduct **vulnerability assessments and penetration testing** across web, mobile and API applications aligned with the OWASP Top 10.
-- Working knowledge of **ISO 27001, NIST CSF, NIST SP 800-53, COBIT 2019, CIS Controls v8, PCI DSS, GDPR and ITIL 4**.
+- Cybersecurity Engineer with hands-on experience in information security **since 2021**, specializing in **ISO/IEC 27001:2022 ISMS implementation, risk assessment and security auditing**.
+- Currently supporting **ISO/IEC 27001:2022 implementation, ISMS documentation, external security audits, internal control assessments, risk treatment and compliance activities** at Security Experts (Pvt.) Limited.
+- Contributed to **10+ internal audits and 4+ external security & compliance audits**, including audit evidence collection, control verification and non-conformance identification.
+- Experienced in **SOC operations, SIEM monitoring, threat detection, incident investigation and digital forensics**.
+- Conduct **vulnerability assessments and penetration testing** across **web, mobile and API applications** aligned with the **OWASP Top 10**, with remediation validation and clear technical reporting.
+- Key frameworks: **ISO/IEC 27001:2022** (ISMS implementation & auditing, gap analysis, risk assessment & treatment, control assessment, audit evidence, risk registers) and **OWASP Top 10** (web, API and mobile application security testing).
 
 ## What I Do
 
 | Domain | Capabilities |
 | :--- | :--- |
-| **GRC & Information Security** | ISO 27001 & ISMS implementation, risk assessment, gap analysis, internal & external audits, security policies, control assessment, risk treatment |
+| **GRC & Information Security** | ISO/IEC 27001:2022 ISMS implementation, risk assessment & treatment, gap analysis, internal & external audits, security policies, control assessment, audit evidence, risk registers |
 | **Cybersecurity Engineering & VAPT** | Vulnerability assessment, penetration testing, web / mobile / API security testing, network security, OWASP Top 10, remediation validation |
-| **SOC & Incident Response** | SIEM monitoring with Wazuh & Splunk, threat detection, threat hunting, log analysis, incident investigation & response, vulnerability management |
+| **SOC & Incident Response** | SIEM monitoring with Wazuh & Splunk, threat detection, threat hunting, log analysis, incident investigation & response, cyber threat intelligence, vulnerability management |
 | **Digital Forensics** | Disk & memory forensics, evidence acquisition and analysis with Autopsy, Volatility and FTK Imager, technical reporting |
 
 ## Certifications
@@ -68,20 +69,26 @@
   <tbody>
     <tr><td><a href="certificates/iso-27001-lead-auditor-mastermind.pdf"><strong>ISO/IEC 27001:2022 Lead Auditor</strong></a></td><td>Mastermind Assurance</td><td>GRC &amp; Audit</td><td>2026</td></tr>
     <tr><td><a href="certificates/iso-27001-information-security-associate-skillfront.pdf"><strong>ISO/IEC 27001:2022 Information Security Associate</strong></a></td><td>SkillFront</td><td>GRC &amp; Audit</td><td>2025</td></tr>
-    <tr><td><a href="certificates/cgrcp-certified-grc-professional.pdf"><strong>Certified GRC Professional (CGRCP)</strong></a></td><td>Red Team Leaders</td><td>GRC &amp; Audit</td><td>2026</td></tr>
     <tr><td><a href="certificates/ai-security-and-governance-securiti.pdf"><strong>AI Security &amp; Governance</strong></a></td><td>Securiti</td><td>AI Governance</td><td>2025</td></tr>
-    <tr><td><a href="certificates/csa-certified-soc-analyst-ec-council.pdf"><strong>Certified SOC Analyst (CSA)</strong></a></td><td>EC-Council</td><td>SOC &amp; Blue Team</td><td>2025</td></tr>
+    <tr><td><strong>Certified Ethical Hacker (CEH)</strong></td><td>NAVTTC</td><td>Offensive Security</td><td>—</td></tr>
     <tr><td><a href="certificates/cbtp-certified-blue-team-practitioner.pdf"><strong>Certified Blue Team Practitioner (CBTP) — Merit</strong></a></td><td>SecOps Group</td><td>SOC &amp; Blue Team</td><td>2026</td></tr>
-    <tr><td><a href="certificates/crpo-certified-ransomware-protection-officer.pdf"><strong>Certified Ransomware Protection Officer (CRPO)</strong></a></td><td>EU Cyber Academy</td><td>SOC &amp; Blue Team</td><td>2025</td></tr>
-    <tr><td><a href="certificates/cpps-certified-phishing-prevention-specialist.pdf"><strong>Certified Phishing Prevention Specialist (CPPS)</strong></a></td><td>Hack &amp; Fix Academy</td><td>SOC &amp; Blue Team</td><td>2025</td></tr>
-    <tr><td><a href="certificates/cti-101-arcx.pdf"><strong>Cyber Threat Intelligence 101</strong></a></td><td>ARCx</td><td>Threat Intelligence</td><td>2025</td></tr>
-    <tr><td><a href="certificates/foundations-of-log-analysis-for-cyber-defense.pdf"><strong>Foundations of Log Analysis for Cyber Defense</strong></a></td><td>Red Team Leaders</td><td>SOC &amp; Blue Team</td><td>2025</td></tr>
+    <tr><td><strong>Certified in Risk and Information Systems Control (CRISC)</strong></td><td>—</td><td>GRC &amp; Audit</td><td>—</td></tr>
+    <tr><td><a href="certificates/cgrcp-certified-grc-professional.pdf"><strong>Certified GRC Professional (CGRCP)</strong></a></td><td>Red Team Leaders</td><td>GRC &amp; Audit</td><td>2026</td></tr>
     <tr><td><a href="certificates/ctiga-threat-intelligence-governance-analyst.pdf"><strong>Certified Threat Intelligence &amp; Governance Analyst (CTIGA)</strong></a></td><td>Red Team Leaders</td><td>Threat Intelligence</td><td>2026</td></tr>
-    <tr><td><a href="certificates/ccep-cybersecurity-educator-professional.pdf"><strong>Certified Cybersecurity Educator Professional (CCEP)</strong></a></td><td>Red Team Leaders</td><td>Professional</td><td>2025</td></tr>
+    <tr><td><a href="certificates/cti-101-arcx.pdf"><strong>Cyber Threat Intelligence 101</strong></a></td><td>ARCx</td><td>Threat Intelligence</td><td>2025</td></tr>
+    <tr><td><strong>Cyber Forensics &amp; Threat Hunting</strong></td><td>Udemy</td><td>Digital Forensics</td><td>—</td></tr>
     <tr><td><a href="certificates/vapt-alison.pdf"><strong>Vulnerability Assessment &amp; Penetration Testing (VAPT)</strong></a></td><td>Alison</td><td>Offensive Security</td><td>2024</td></tr>
-    <tr><td><a href="certificates/nasa-observe-the-moon-2024.png"><strong>International Observe the Moon Night 2024</strong></a></td><td>NASA</td><td>Recognition</td><td>2024</td></tr>
+    <tr><td><a href="certificates/ccep-cybersecurity-educator-professional.pdf"><strong>Certified Cybersecurity Educator Professional (CCEP)</strong></a></td><td>Red Team Leaders</td><td>Professional</td><td>2025</td></tr>
+    <tr><td><a href="certificates/cpps-certified-phishing-prevention-specialist.pdf"><strong>Certified Phishing Prevention Specialist (CPPS)</strong></a></td><td>Hack &amp; Fix Academy</td><td>SOC &amp; Blue Team</td><td>2025</td></tr>
+    <tr><td><a href="certificates/crpo-certified-ransomware-protection-officer.pdf"><strong>Certified Ransomware Protection Officer (CRPO)</strong></a></td><td>EU Cyber Academy</td><td>SOC &amp; Blue Team</td><td>2025</td></tr>
   </tbody>
 </table>
+
+### Additional Credentials &amp; Recognition
+
+- <a href="certificates/csa-certified-soc-analyst-ec-council.pdf"><strong>Certified SOC Analyst (CSA)</strong></a> · EC-Council · 2025
+- <a href="certificates/foundations-of-log-analysis-for-cyber-defense.pdf"><strong>Foundations of Log Analysis for Cyber Defense</strong></a> · Red Team Leaders · 2025
+- <a href="certificates/nasa-observe-the-moon-2024.png"><strong>International Observe the Moon Night 2024</strong></a> · NASA · 2024
 
 <details>
 <summary><strong>View all 14 certificate previews</strong></summary>
@@ -112,37 +119,60 @@
 </p>
 </details>
 
-<p align="center"><sub>All 14 certificates are stored in this repository under <a href="certificates/"><code>certificates/</code></a> and in the <a href="https://hasnain538.github.io/certifications.html">portfolio certifications section</a>.</sub></p>
+<p align="center"><sub>All 14 certificate files are stored in this repository under <a href="certificates/"><code>certificates/</code></a> and in the <a href="https://hasnain538.github.io/certifications.html">portfolio certifications section</a>.</sub></p>
 
 ## Experience
 
 **Cybersecurity Engineer &amp; Information Security Auditor** · Security Experts (Pvt.) Limited · `2024 — Present`
 - Support ISO/IEC 27001:2022 implementation, ISMS documentation and compliance activities.
-- Participate in 4+ external security and compliance audits and contribute to 10+ internal audit and control assessment activities.
-- Conduct vulnerability assessments, risk-based security evaluations and security control validation.
-- Prepare audit evidence, compliance reports, risk registers and security documentation.
+- Participated in 4+ external security and compliance audits.
+- Contributed to 10+ internal audit and control assessment activities.
+- Conduct vulnerability assessments and risk-based security evaluations.
+- Support risk identification, treatment planning, remediation tracking and control validation.
+- Verify security controls, review ISMS documentation, collect audit evidence and identify non-compliances.
+- Prepare compliance reports, risk registers and security documentation.
+- Assist in cyber threat intelligence, incident response and security monitoring.
+- Participate in cybersecurity exercises, technical assessments and awareness initiatives.
 
 **SOC Intern** · ITSOLERA (Remote) · `Jul 2025 — Sep 2025`
 - Monitored security alerts and events using Wazuh and Splunk SIEM.
-- Assisted in incident detection, investigation, escalation, log analysis and threat hunting.
+- Assisted in incident detection, investigation, escalation and documentation.
+- Performed log analysis and basic threat hunting.
+- Identified suspicious activities and potential security anomalies.
 
 **Cybersecurity Engineer &amp; Project Coordinator** · CODLINE LLP · `Oct 2023 — Oct 2024`
-- Conducted vulnerability assessments of web and mobile applications and assisted with penetration testing.
-- Supported secure network configurations with firewalls, IDS/IPS and VPN security controls.
+- Conducted vulnerability assessments of web and mobile applications.
+- Assisted with penetration testing, remediation and validation.
+- Supported secure network configurations, firewalls, IDS/IPS and VPN controls.
+- Coordinated technical project activities and security deliverables.
 
 **Freelance Cybersecurity Specialist** · Fiverr · `2021 — Present`
-- Deliver penetration testing, vulnerability assessment and digital forensic services with technical reporting and remediation recommendations.
+- Deliver penetration testing and vulnerability assessment services for web applications and IT environments.
+- Perform digital forensic investigations and security analysis.
+- Prepare technical reports with remediation recommendations.
+
+## Education
+
+- **BS Information Technology** · Ghazi University · `2020 — 2024`
+- **Intermediate (Pre-Engineering)**
+- **Matriculation (Science)**
+
+## Additional Skills
+
+- Technical documentation and security reporting
+- Audit evidence management
+- Risk-based problem solving and stakeholder communication
+- Microsoft Office, WPS Office, LibreOffice
+- **Languages:** English (Fluent)
 
 ## Tech Stack
 
 <p>
   <img src="https://img.shields.io/badge/ISO%2FIEC_27001:2022-2dd4bf?style=flat-square&logoColor=white" alt="ISO 27001" />
-  <img src="https://img.shields.io/badge/NIST_CSF-38bdf8?style=flat-square" alt="NIST CSF" />
-  <img src="https://img.shields.io/badge/NIST_SP_800--53-38bdf8?style=flat-square" alt="NIST 800-53" />
-  <img src="https://img.shields.io/badge/COBIT_2019-818cf8?style=flat-square" alt="COBIT" />
-  <img src="https://img.shields.io/badge/CIS_Controls_v8-818cf8?style=flat-square" alt="CIS Controls" />
-  <img src="https://img.shields.io/badge/PCI_DSS-64748b?style=flat-square" alt="PCI DSS" />
-  <img src="https://img.shields.io/badge/GDPR-64748b?style=flat-square" alt="GDPR" />
+  <img src="https://img.shields.io/badge/OWASP_Top_10-38bdf8?style=flat-square" alt="OWASP Top 10" />
+  <img src="https://img.shields.io/badge/ISMS_Implementation-818cf8?style=flat-square" alt="ISMS Implementation" />
+  <img src="https://img.shields.io/badge/Risk_Assessment-64748b?style=flat-square" alt="Risk Assessment" />
+  <img src="https://img.shields.io/badge/Control_Assessment-64748b?style=flat-square" alt="Control Assessment" />
 </p>
 <p>
   <img src="https://img.shields.io/badge/Wazuh-2dd4bf?style=flat-square&logo=wazuh&logoColor=white" alt="Wazuh" />
@@ -153,6 +183,8 @@
   <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white" alt="Burp Suite" />
   <img src="https://img.shields.io/badge/Nmap-0E83CD?style=flat-square&logo=nmap&logoColor=white" alt="Nmap" />
   <img src="https://img.shields.io/badge/pfSense-CA2128?style=flat-square" alt="pfSense" />
+  <img src="https://img.shields.io/badge/IDS%2FIPS-2dd4bf?style=flat-square" alt="IDS/IPS" />
+  <img src="https://img.shields.io/badge/VPN-38bdf8?style=flat-square" alt="VPN" />
 </p>
 <p>
   <img src="https://img.shields.io/badge/Autopsy-818cf8?style=flat-square" alt="Autopsy" />
@@ -161,6 +193,7 @@
   <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white" alt="Kali Linux" />
   <img src="https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white" alt="Ubuntu" />
   <img src="https://img.shields.io/badge/Windows_Server-0078D6?style=flat-square&logo=windows&logoColor=white" alt="Windows Server" />
+  <img src="https://img.shields.io/badge/Windows_Enterprise-0078D6?style=flat-square&logo=windows&logoColor=white" alt="Windows Enterprise" />
 </p>
 
 ## GitHub Activity

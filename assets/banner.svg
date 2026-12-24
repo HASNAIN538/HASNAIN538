@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="340" viewBox="0 0 1280 340" role="img" aria-label="Hasnain Abbas — Cybersecurity Engineer and Information Security Auditor">
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="340" viewBox="0 0 1280 340" role="img" aria-label="Hasnain Abbas — Cybersecurity Engineer">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#050a13"/>
@@ -54,7 +54,7 @@
   <path d="M92 86c22 15 47 19 56 19v47c0 41-25 68-56 85-31-17-56-44-56-85v-47c9 0 34-4 56-19z" fill="none" stroke="#c7fff7" stroke-opacity="0.5" stroke-width="1.5"/>
   <path d="m66 168 17 17 35-38" fill="none" stroke="#031018" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
 
-  <text x="196" y="112" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="3" fill="#5eead4">CYBERSECURITY ENGINEER &amp; INFORMATION SECURITY AUDITOR</text>
+  <text x="196" y="112" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="3" fill="#5eead4">CYBERSECURITY ENGINEER</text>
   <text x="194" y="186" font-family="'Segoe UI', Arial, sans-serif" font-size="68" font-weight="700" letter-spacing="-1" fill="#f1f7ff">HASNAIN ABBAS</text>
   <rect x="196" y="208" width="112" height="4" rx="2" fill="url(#accent)"/>
   <text x="196" y="252" font-family="'Segoe UI', Arial, sans-serif" font-size="20" font-weight="500" fill="#a9bbd1">GRC Specialist  ·  SOC Analyst  ·  VAPT Specialist</text>
@@ -62,7 +62,7 @@
     <rect x="196" y="276" width="146" height="32" rx="16" fill="#0c1c31" stroke="#2dd4bf" stroke-opacity="0.45"/>
     <text x="269" y="297" text-anchor="middle">ISO/IEC 27001:2022</text>
     <rect x="354" y="276" width="118" height="32" rx="16" fill="#0c1c31" stroke="#38bdf8" stroke-opacity="0.45"/>
-    <text x="413" y="297" text-anchor="middle">NIST CSF · COBIT</text>
+    <text x="413" y="297" text-anchor="middle">OWASP TOP 10 · VAPT</text>
     <rect x="484" y="276" width="134" height="32" rx="16" fill="#0c1c31" stroke="#818cf8" stroke-opacity="0.5"/>
     <text x="551" y="297" text-anchor="middle">SOC · SIEM · DFIR</text>
   </g>
